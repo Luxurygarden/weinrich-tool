@@ -1,0 +1,138 @@
+/* Edenova LABS — generated from tokens.json. Nie edytuj ręcznie: zmień tokens.json i uruchom scripts/build-tokens.mjs */
+
+:root, [data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0a0807;
+  --surface: #14100d;
+  --surface-raised: #1e1813;
+  --ink: #f9eee0;
+  --ink-muted: #a3988c;
+  --champagne: #edc595;
+  --copper: #c98a5c;
+  --on-copper: #0a0807;
+  --copper-core: #a86c48;
+  --copper-glow: #d8a878;
+  --hairline: #8a6446;
+  --hairline-soft: #3a2c20;
+  --focus: #edc595;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --ground: #f6efe4;
+  --surface: #fbf7f0;
+  --surface-raised: #ffffff;
+  --ink: #17110d;
+  --ink-muted: #6b5f52;
+  --champagne: #7a5a22;
+  --copper: #8a5333;
+  --on-copper: #fbf7f0;
+  --copper-core: #a86c48;
+  --copper-glow: #c98a5c;
+  --hairline: #9c7658;
+  --hairline-soft: #d9c9b4;
+  --focus: #7a4527;
+}
+
+:root {
+  /* Rodziny fontów */
+  --font-display: "Cormorant Garamond", "Cormorant", Georgia, serif;
+  --font-wordmark: "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  /* spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  /* radius */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-round: 50%;
+  /* shadow */
+  --glow-copper: 0 0 24px rgba(201, 138, 92, 0.35);
+  --glow-dot: 0 0 8px rgba(216, 168, 120, 0.6);
+}
+
+/* Style tekstu: klasa .t-<nazwa> */
+.t-display-xl {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 72px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.t-display-xl-italic {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 72px;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+.t-display-l {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 500;
+}
+.t-display-m {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 500;
+}
+.t-wordmark {
+  font-family: var(--font-wordmark);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+.t-wordmark-sub {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+.t-lead {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 300;
+}
+.t-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+}
+.t-body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+}
+.t-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.t-code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+}
