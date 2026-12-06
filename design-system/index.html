@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edenova LABS — Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Cinzel&family=Jost:wght@300;400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/components.css">
+<style>
+  .page{max-width:1200px;margin:0 auto;padding:var(--space-12) var(--space-8);display:flex;flex-direction:column;gap:var(--space-16)}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);flex-wrap:wrap}
+  h2{margin:0 0 var(--space-6)}
+  .row{display:flex;gap:var(--space-6);flex-wrap:wrap;align-items:flex-start}
+  .sw{width:150px;border:1px solid var(--hairline-soft);border-radius:var(--radius-md);overflow:hidden;background:var(--surface)}
+  .sw i{display:block;height:72px;border-bottom:1px solid var(--hairline-soft)}
+  .sw b{display:block;padding:var(--space-2) var(--space-3) 0;font:500 14px/20px var(--font-sans)}
+  .sw code{display:block;padding:0 var(--space-3) var(--space-3);font:400 13px/20px var(--font-mono);color:var(--ink-muted)}
+  .type>*{margin:0 0 var(--space-4)}
+</style>
+</head>
+<body class="eden-body">
+<section class="eden-hero">
+  <div class="eden-hero__content">
+    <p class="eden-hero__wordmark">EDENOVA<small>LABS</small></p>
+    <h1 class="eden-hero__title">Ogrody premium,<br><em>zbudowane jak system.</em></h1>
+    <p class="eden-hero__labels">Projekt · Wykonawstwo · Audyt · AI · PL &amp; DE</p>
+    <div class="row"><a class="eden-btn eden-btn--primary" href="#">Zamów audyt</a><a class="eden-btn eden-btn--secondary" href="#">Zobacz przykład</a></div>
+  </div>
+  <div class="eden-hero__ring" data-sunburst aria-hidden="true"></div>
+</section>
+
+<main class="page">
+  <div class="bar">
+    <p class="t-eyebrow" style="color:var(--ink-muted);margin:0">Design system · tokeny + komponenty</p>
+    <button class="eden-btn eden-btn--secondary" id="theme">Motyw jasny (dokumenty)</button>
+  </div>
+
+  <section><h2 class="t-display-l">Kolory</h2><div class="row" id="swatches"></div></section>
+
+  <section class="type"><h2 class="t-display-l">Typografia</h2>
+    <p class="t-display-xl">Ogrody premium,</p>
+    <p class="t-display-xl-italic" style="color:var(--champagne)">zbudowane jak system.</p>
+    <p class="t-display-m">Ten taras ma 2 lata.</p>
+    <p class="t-wordmark" style="color:var(--copper)">Edenova</p>
+    <p class="t-lead" style="color:var(--ink-muted)">Projekt, wykonawstwo, audyt i AI w jednym systemie.</p>
+    <p class="t-body">Pod spodem jest geowłóknina, zagęszczona podbudowa i spadek 2%.</p>
+    <p class="t-eyebrow" style="color:var(--ink-muted)">Audyt · AI · PL &amp; DE</p>
+  </section>
+
+  <section><h2 class="t-display-l">Przyciski</h2>
+    <div class="row"><button class="eden-btn eden-btn--primary">Zamów audyt</button><button class="eden-btn eden-btn--secondary">Zobacz przykład</button><a class="eden-btn eden-btn--text" href="#">Checklista odbioru tarasu</a><button class="eden-btn eden-btn--primary" disabled>Wyłączony</button></div>
+  </section>
+
+  <section><h2 class="t-display-l">Karty</h2>
+    <div class="row">
+      <article class="eden-card">
+        <p class="eden-card__eyebrow">Audyt · PL &amp; DE</p>
+        <h3 class="eden-card__title">Ten taras ma 2 lata. <em>Pod spodem jest bomba.</em></h3>
+        <p class="eden-card__body">Pod spodem jest geowłóknina, zagęszczona podbudowa i spadek 2%. Sprawdzamy to, zanim odbierzesz prace.</p>
+        <hr class="eden-card__rule"><p class="eden-card__meta">Norma DIN 18318 / FLL</p>
+        <div class="eden-card__actions"><a class="eden-btn eden-btn--primary" href="#">Zamów audyt</a></div>
+      </article>
+      <article class="eden-card eden-card--raised">
+        <p class="eden-card__eyebrow">Projekt</p><h3 class="eden-card__title">Pod powierzchnią</h3>
+        <p class="eden-card__body">Wariant podniesiony na tle <code>surface</code>.</p>
+      </article>
+      <div><span class="eden-ai-badge">AI</span><p class="t-body-sm" style="color:var(--ink-muted);max-width:240px">Mój cyfrowy sobowtór. Wiedza – prawdziwa.</p></div>
+    </div>
+  </section>
+
+  <section><h2 class="t-display-l">Materiały marki</h2>
+    <div class="row">
+      <img src="assets/brand/edenova-labs-banner.png" alt="Banner Edenova LABS" style="max-width:100%;border-radius:var(--radius-md)">
+      <img src="assets/brand/edenova-lockup-still.png" alt="Liść i logo EDENOVA" style="width:280px;border-radius:var(--radius-md)">
+      <video src="assets/motion/edenova-copper-line.mp4" controls muted style="width:480px;max-width:100%;border-radius:var(--radius-md)"></video>
+    </div>
+  </section>
+</main>
+<script src="components/sunburst.js"></script>
+<script>
+  var names=["ground","surface","surface-raised","ink","ink-muted","champagne","copper","on-copper","copper-core","copper-glow","hairline","hairline-soft","focus"];
+  function paint(){var cs=getComputedStyle(document.documentElement),box=document.getElementById('swatches');box.innerHTML='';
+    names.forEach(function(n){var v=cs.getPropertyValue('--'+n).trim();box.insertAdjacentHTML('beforeend','<div class="sw"><i style="background:'+v+'"></i><b>'+n+'</b><code>'+v+'</code></div>')});}
+  paint();
+  document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark';
+    r.dataset.theme=d?'light':'dark';this.textContent=d?'Motyw ciemny (marka)':'Motyw jasny (dokumenty)';paint();};
+</script>
+</body>
+</html>
